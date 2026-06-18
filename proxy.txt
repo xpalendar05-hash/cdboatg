@@ -1,0 +1,6 @@
+192.168.1.1:8080
+10.0.0.1:3128
+172.16.0.1:80
+8.8.8.8:1080
+1.1.1.1:8080
+(Buraya proxylerinizi her satıra bir tane gelecek şekilde ekleyin)
